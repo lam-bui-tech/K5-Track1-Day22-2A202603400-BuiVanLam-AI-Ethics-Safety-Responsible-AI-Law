@@ -1,10 +1,8 @@
-# 2 · Industry Risk Snapshot
-
-> Điền theo [Bước 1–2](../docs/03-industry-snapshot.md). Ngành ghi ở mục 1 của [README](../README.md). Mỗi dòng có **đánh giá** và **lý do**.
+# 2. Industry Risk Snapshot — Ngành Content creator
 
 | Nội dung | Đánh giá của tôi và lý do |
-|---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| :--- | :--- |
+| 1. Những tác hại chính có thể xảy ra | **Cộng đồng / Người xem (bao gồm người già và trẻ nhỏ):** Tiếp nhận thông tin sai lệch (hallucination), tin giả, nội dung kích động hoặc thông tin sức khỏe/tài chính không rõ nguồn gốc, thiếu giấy tờ xác thực (ví dụ: mẹo chữa ung thư phản khoa học). Do đặc thù nội dung số lan truyền cực nhanh và "không có phanh", tác hại có thể lan rộng tức thì.<br>**Nhà sáng tạo nội dung / Nghệ sĩ gốc:** Bị xâm phạm bản quyền, thu thập tác phẩm trái phép để huấn luyện AI, sao chép phong cách hoặc giả mạo danh tính/giọng nói (deepfake, voice cloning) làm mất thu nhập và tổn hại uy tín.<br>**Nhân sự ngành sáng tạo:** Bị thay thế hoặc cắt giảm việc làm bởi nội dung AI giá rẻ, thiếu minh bạch.<br>**Xã hội / Quốc gia / Tổ chức:** Rủi ro liên quan đến vấn đề nhức nhối xã hội, chủ quyền quốc gia, tuyên truyền gây kích động; tổ chức xuất bản bị khủng hoảng uy tín và kiện tụng. |
+| 2. Mức độ high stakes | **Trung bình – Cao.**<br>- **Trung bình** đối với nội dung giải trí thuần túy (sai sót ít gây hậu quả nghiêm trọng ngay lập tức).<br>- **Cao** đối với nội dung mang tính truyền tải thông tin đại chúng trên không gian số — nơi nội dung lan truyền rất nhanh và không có phanh — đặc biệt khi liên quan đến sức khỏe/tài chính (YMYL) không có nguồn xác thực, vấn đề nhạy cảm xã hội, chủ quyền quốc gia, tuyên truyền kích động, hoặc giả mạo danh tính, tác động trực tiếp đến cả người già và trẻ nhỏ. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | - Dữ liệu sinh trắc học (giọng nói, khuôn mặt, hình ảnh cá nhân của nhà sáng tạo/người nổi tiếng).<br>- Tác phẩm có bản quyền (tranh ảnh, bài báo, sách, âm thanh, video) dùng để huấn luyện hoặc tạo nội dung phái sinh.<br>- Thông tin định danh cá nhân (PII) và dữ liệu hành vi người dùng dùng để cá nhân hóa nội dung/thuật toán đề xuất. |
+| 4. Nhu cầu human review | - **Mức độ:** Bắt buộc và cần quản lý chặt chẽ đối với nội dung xuất bản công khai, đặc biệt là nội dung tư vấn sức khỏe/tài chính (YMYL), nội dung nhạy cảm xã hội/chính trị, và nội dung sử dụng hình ảnh/giọng nói người thật.<br>- **Ai review:** Biên tập viên chuyên môn (kiểm chứng sự thật, nguồn gốc và giấy tờ xác thực), bộ phận pháp chế/bản quyền (kiểm tra IP và quyền nhân thân), và kiểm duyệt viên nền tảng.<br>- **Thời điểm review:** Trước khi xuất bản (pre-publication) đối với nội dung có rủi ro cao; và kiểm toán/gỡ bỏ nhanh (post-publication audit) khi phát hiện sai sót hoặc lan truyền độc hại. |
